@@ -93,7 +93,7 @@ output(inventory)
 
 **Fallback (Bash)**:
 ```bash
-python3 ~/.claude/skills/create-agent/scripts/list_agents.py
+~/.local/bin/python3 ~/.claude/skills/create-agent/scripts/list_agents.py
 ```
 
 Evaluate overlap:
@@ -116,7 +116,7 @@ Determine these parameters:
 ### Step 4: Create the Agent File
 
 ```bash
-python3 ~/.claude/skills/create-agent/scripts/init_agent.py <agent-name> \
+~/.local/bin/python3 ~/.claude/skills/create-agent/scripts/init_agent.py <agent-name> \
   --model <haiku|sonnet|opus> \
   --max-turns <N> \
   --tools "Read, Write, Edit, Bash"
@@ -139,7 +139,7 @@ Update `~/.claude/agents/AGENT-SKILL-MAP.md`:
 ### Step 6: Validate
 
 ```bash
-python3 ~/.claude/skills/create-agent/scripts/validate_agent.py <agent-name>
+~/.local/bin/python3 ~/.claude/skills/create-agent/scripts/validate_agent.py <agent-name>
 ```
 
 Checks:
@@ -244,6 +244,10 @@ Do NOT [anti-pattern 2].
 - **Role-based**: describe WHAT it is, not what it does
 - **Kebab-case**: `code-analyst` not `codeAnalyst`
 - **Short**: 1-2 words max
+
+## See Also
+
+- **`create-skill`** — To create a new skill (workflow/procedure), see `create-skill`.
 
 ## Sandbox Optimization
 
