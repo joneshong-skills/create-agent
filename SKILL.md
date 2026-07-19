@@ -1,14 +1,10 @@
 ---
 name: create-agent
-description: >-
-  This skill should be used when the user asks to "create an agent", "build an agent",
-  "make a specialized agent", "add a new agent", "design an agent profile",
-  "建立 agent", "新增 agent", "做一個專家 agent", "特化 agent",
-  mentions creating custom agents for Claude Code,
-  or discusses agent specialization, agent design, or agent architecture.
+description: "agent, create, build, specialized, add, design, profile, 建立 agent, 新增 agent, 做一個專家 agent"
 version: 0.2.0
 tools: Read, Write, Edit, Bash, Glob, Grep, sandbox_execute
 argument-hint: "<domain or specialty>"
+disable-model-invocation: true
 ---
 
 # Create Agent
