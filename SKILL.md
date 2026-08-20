@@ -80,8 +80,9 @@ Ask (only what is missing):
 **Preferred (Sandbox)**:
 ```python
 # sandbox_execute
+import os
 import sys
-sys.path.insert(0, "/Users/joneshong/.claude/skills/create-agent/scripts")
+sys.path.insert(0, os.path.expanduser("~/.claude/skills/create-agent/scripts"))
 import list_agents
 inventory = list_agents.get_all()
 output(inventory)
